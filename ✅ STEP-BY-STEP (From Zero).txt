@@ -1,0 +1,34 @@
+✅ STEP-BY-STEP (From Zero)
+🔹 Step 1 — Turn On Laptop
+
+Open:
+
+👉 Command Prompt
+
+🔹 Step 2 — Go To Your Model Folder
+
+If your folder is here:
+
+E:\YOLO_PREDICTION
+
+Type:
+
+E:
+cd YOLO_PREDICTION
+
+You should see:
+
+E:\YOLO_PREDICTION>
+🔹 Step 3 — Run Prediction Directly
+
+No need to reinstall anything.
+
+Just run:
+
+yolo detect predict model=best.pt source="path_to_your_image.jpg"
+
+Example:
+
+yolo detect predict model=best.pt source="E:\images\car.jpg"
+
+Done.
